@@ -1,0 +1,1 @@
+Developers use different IDEs / code editors for modifying source code.  This will hopefully turn into a collection of configs and whatnot for specific editors.
