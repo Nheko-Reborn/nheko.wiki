@@ -1,4 +1,5 @@
 Welcome to the nheko wiki!
 
+See the current list of shortcuts here: [[Shortcuts]]
 
-There's not a lot here right now, but hopefully we can add stuff over time...
+For the current `/commands`, click here: [[Commands]]
