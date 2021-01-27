@@ -1,4 +1,5 @@
 * [[Home]]
 * [[Shortcuts]]
+* [[Commands]]
 * [[Configs for various IDEs]]
   * [[VS Code]]
