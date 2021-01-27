@@ -1,0 +1,30 @@
+# Supported commands
+
+All commands are entered in the input line, where you would submit text messages in a room.
+
+## Custom messages
+
+- `/me <message>` – send a message as an emote, where your username is prefixed
+- `/react <text>` – send a message as a reaction when you’re replying to a message
+
+## Room management
+
+- `/join <roomname>` – join a room
+- `/roomnick <roomname>` – change your nickname in a single room
+- `/invite <username>` – invite a user into the current room
+- `/kick <username>` – kick a user from the current room
+- `/ban <username>` – ban a user from the current room
+- `/unban <username>` – unban a user
+
+## Emoticons
+
+- `/shrug` – inserts `¯\_(ツ)_/¯`
+- `/fliptable` – inserts `(╯°□°)╯︵ ┻━┻`
+- `/unfliptable` – inserts ` ┯━┯╭( º _ º╭)`
+- `/sovietflip` – inserts `ノ┬─┬ノ ︵ ( \\o°o)\\`
+
+## Advanced
+
+- `/clear-timeline` – it removes all but the most recent messages from the currently rendered timeline and then refetches it from the server; can be used to fix some cache issues
+- `/rotate-megolm-session` – it rotates the encryption key used to send encrypted messages in a room
+
