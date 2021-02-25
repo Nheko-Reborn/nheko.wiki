@@ -6,6 +6,8 @@ All commands are entered in the input line, where you would submit text messages
 
 - `/me <message>` – send a message as an emote, where your username is prefixed
 - `/react <text>` – send a message as a reaction when you’re replying to a message
+- `/md` – force Markdown when sending the current message
+- `/plain` – force plain text when sending the current message 
 
 ## Room management
 
