@@ -8,6 +8,9 @@ All commands are entered in the input line, where you would submit text messages
 - `/react <text>` – send a message as a reaction when you’re replying to a message
 - `/md` – force Markdown when sending the current message
 - `/plain` – force plain text when sending the current message 
+- `/rainbow` – Send a message in rainbow colors
+- `/notice` – Send a message as `m.room.notice`, which does not cause a notification by default
+- `/rainbownotice` – Send a notice in rainbow colors
 
 ## Room management
 
