@@ -9,12 +9,14 @@ All commands are entered in the input line, where you would submit text messages
 - `/md` – force Markdown when sending the current message
 - `/plain` – force plain text when sending the current message 
 - `/rainbow` – Send a message in rainbow colors
+- `/rainbowme` – Send a `/me` message in rainbow colors
 - `/notice` – Send a message as `m.room.notice`, which does not cause a notification by default
-- `/rainbownotice` – Send a notice in rainbow colors
+- `/rainbownotice` – Send a `/notice` in rainbow colors
 
 ## Room management
 
 - `/join <roomname>` – join a room
+- `/part`/`/leave` – Leave the current room
 - `/roomnick <roomname>` – change your nickname in a single room
 - `/invite <username>` – invite a user into the current room
 - `/kick <username>` – kick a user from the current room
