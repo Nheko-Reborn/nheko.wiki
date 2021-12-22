@@ -29,4 +29,5 @@ All commands are entered in the input line, where you would submit text messages
 
 - `/clear-timeline` – it removes all but the most recent messages from the currently rendered timeline and then refetches it from the server; can be used to fix some cache issues
 - `/rotate-megolm-session` – it rotates the encryption key used to send encrypted messages in a room
+- `/converttodm`/`/converttoroom` - converst a room to a direct chat or back
 
