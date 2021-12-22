@@ -18,6 +18,10 @@ All commands are entered in the input line, where you would submit text messages
 - `/ban <username>` – ban a user from the current room
 - `/unban <username>` – unban a user
 
+## Navigation
+
+- `/goto <matrix uri/matrix.to link/eventid>` - navigates to a specific event as if you clicked on such a link in the timeline
+
 ## Emoticons
 
 - `/shrug` – inserts `¯\_(ツ)_/¯`
