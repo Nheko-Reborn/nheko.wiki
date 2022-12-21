@@ -14,7 +14,7 @@ Example files for getting debugging and cmake configuring / building working aut
             "type": "cppdbg",
             "request": "launch",
             // For windows: ${workspaceFolder}/build/nheko.exe
-            // For BSD and Linux: ${workspaceFolder/nheko
+            // For BSD and Linux: ${workspaceFolder}/nheko
             // For macOS: ${workspaceFolder}/nheko.app/Contents/MacOS/nheko
             "program": "${workspaceFolder}/build/nheko.app/Contents/MacOS/nheko",
             "args": [],
