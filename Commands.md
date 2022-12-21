@@ -12,6 +12,8 @@ All commands are entered in the input line, where you would submit text messages
 - `/rainbowme` – Send a `/me` message in rainbow colors
 - `/notice` – Send a message as `m.room.notice`, which does not cause a notification by default
 - `/rainbownotice` – Send a `/notice` in rainbow colors
+- `/confetti` - Send a message with confetti
+- `/rainbowconfetti` - Send a rainbow message with confetti
 
 ## Room management
 
